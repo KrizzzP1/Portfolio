@@ -4,7 +4,7 @@ My personal website: [krizzzp1.github.io/Portfolio](https://krizzzp1.github.io/P
 
 ![The home page of the portfolio](docs/screenshot.png)
 
-It covers my work at UTRGV's Regional Security Operations Center, my projects, skills, and education. Built with HTML, CSS, and a little JavaScript, and hosted on GitHub Pages from the `main` branch.
+It covers my work at UTRGV's Regional Security Operations Center, my projects, skills, and education. The code was written with AI tools (Claude), and it's hosted on GitHub Pages from the `main` branch.
 
 ## Privacy and security
 
@@ -41,4 +41,4 @@ Then open http://localhost:8000. Press Ctrl+C in the terminal to stop it.
 - [Inter](https://rsms.me/inter/) font by Rasmus Andersson, SIL Open Font License 1.1 (`fonts/OFL.txt`)
 - Icons from [Font Awesome Free](https://fontawesome.com) 6.4.0, CC BY 4.0
 
-Last updated: November 2026
+Last updated: December 2026
